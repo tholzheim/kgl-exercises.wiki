@@ -4,4 +4,6 @@
 * [Knowledge Graphs Lab Jupyter notebook Exercises](https://github.com/tholzheim/kgl-exercises)
 
 # Books
+* Knowledge Graphs: Methodology, Tools and Selected Use Cases, Dieter Fensel et al, Springer, 2020, ISBN 978-3030374389
+* The Knowledge Graph Cookbook, Andreas Blumauer & Helmut Nagy, edition mono,monochrom, 2020, ISBN ‎ 978-3902796707
 * Conceptual Structures: Information Processing in Mind and Machine , John F. Sowa, Longman Higher Education, 1983, ISBN 978-0201144727

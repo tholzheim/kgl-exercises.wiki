@@ -1,3 +1,11 @@
+# RWTH i5 dbis Knowledge Graphs Lab WS 2021/22
+
+# Helpful Base Knowledge
+* Databases and Query Languages such as SQL
+* Software Engineering Basics
+* Python and common Python Libraries
+
+
 # Links
 * [dbis Knowledge Graphs Lab CMS Page WS 21/22](http://dbis.rwth-aachen.de/cms/teaching/WS2122/knowledge-graphs/view)
 * [RWTH Moodel Knowledge Graphs Lab](https://moodle.rwth-aachen.de/course/view.php?id=15694)

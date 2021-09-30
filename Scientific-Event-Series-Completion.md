@@ -4,6 +4,6 @@ Given a reference of a single scientific event such as _XIX International Minera
 
 See e.g. https://www.tib.eu/en/search/id/TIBKAT%3A193749696/Proceedings-of-the-XIX-International-Mineral-Processing/ as a potential starting point
 
-**Context of the Task*
+** Context of the Task **
 
 This task is the context of the [ConfIDent](https://github.com/SmartDataAnalytics/OpenResearch) project. See https://github.com/SmartDataAnalytics/OpenResearch/issues/184 for an acceptance criterion for this task.

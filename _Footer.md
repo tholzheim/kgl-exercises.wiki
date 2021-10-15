@@ -14,4 +14,4 @@ In this project, the teams extract information about chemical production plants 
 3. query wikidata
 
 # Initial example code to get started
-Chemistry.ipynb in the github
+[Chemistry.ipynb](https://github.com/tholzheim/kgl-exercises/blob/main/chemistry.ipynb) in the github

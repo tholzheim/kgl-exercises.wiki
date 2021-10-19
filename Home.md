@@ -12,7 +12,7 @@
 * [RWTH Moodle Knowledge Graphs Lab WS 21/22](https://moodle.rwth-aachen.de/course/view.php?id=16426)
 * [Knowledge Graphs Lab Jupyter notebook Exercises](https://github.com/tholzheim/kgl-exercises)
 ## Other
-* [Knowledge Graph Introduction - LRI, PARIS SUD UNIVERSITY](https://www.lri.fr/~sais/KGC/)
+* [Knowledge Graphs Introduction - LRI, PARIS SUD UNIVERSITY](https://www.lri.fr/~sais/KGC/)
 # PDF Files
 * [Knowledge Graphs](https://arxiv.org/pdf/2003.02320.pdf)
 

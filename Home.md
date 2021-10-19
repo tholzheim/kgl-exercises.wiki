@@ -13,6 +13,7 @@
 * [Knowledge Graphs Lab Jupyter notebook Exercises](https://github.com/tholzheim/kgl-exercises)
 ## Other
 * [Knowledge Graphs Introduction - LRI, PARIS SUD UNIVERSITY](https://www.lri.fr/~sais/KGC/)
+* [Chiara Campagnola - Introduction to Knowledge Graphs](https://towardsdatascience.com/an-introduction-to-knowledge-graphs-841bbc0e796e)
 # PDF Files
 * [Knowledge Graphs](https://arxiv.org/pdf/2003.02320.pdf)
 

@@ -17,7 +17,8 @@
 * [Ergeta Muca - Introduction to Knowledge Graphs and their Applications](https://medium.com/analytics-vidhya/introduction-to-knowledge-graphs-and-their-applications-fb5b12da2a8b)
 # PDF Files
 * [Knowledge Graphs](https://arxiv.org/pdf/2003.02320.pdf)
-
+* [Knowledge Graphs on the Web –
+an Overview - Heist et al.](https://arxiv.org/pdf/2003.00719.pdf)
 
 # Books
 * Knowledge Graphs: Methodology, Tools and Selected Use Cases, Dieter Fensel et al, Springer, 2020, ISBN 978-3030374389

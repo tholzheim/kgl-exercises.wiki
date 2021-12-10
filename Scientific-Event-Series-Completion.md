@@ -10,3 +10,6 @@ This task is the context of the [ConfIDent](https://github.com/SmartDataAnalytic
 
 **Examples**
 * [VPPC](https://github.com/SmartDataAnalytics/OpenResearch/discussions/190)
+
+
+Please use [Proceedings Title Parser-Service](http://ptp.bitplan.com/parse?titles=Proceedings+of+the+5th+International+Workshop+on+Semantic+Sensor+Networks+%28SSN+2012%29%2CBoston%2C+Massachusetts%2C+USA%2C+November+%0D%0A&examples=example1&format=html&metadebug=on) for the first step. Even if it doe not cover the concrete example above (yet).

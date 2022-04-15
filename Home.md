@@ -6,8 +6,8 @@
 * Python and common Python Libraries
 
 # Tasks
-* [Event Series Completion](/ss22/Scientific-Event-Series-Completion.md)
-* [Chemical Patents](/ss22/Chemical-patents.md)
+* [Event Series Completion](ss22/Scientific-Event-Series-Completion.md)
+* [Chemical Patents](ss22/Chemical-patents.md)
 ---
 # Links
 ## RWTH

@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Tasks](Home#Tasks)
+  * [Event Series Completion](ss22_event_series_completion)
+  * [Chemical Patents](ss22_chemical-patents)
+* [Previous Knowledge Graph Labs](Home#previous-knowledge-graph-labs)
+  * [KGL WS2021/22](RWTH-i5-dbis-Knowledge-Graphs-Lab-WS-2021-22)

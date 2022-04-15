@@ -10,4 +10,4 @@
 * We focus on figures (images) in patents and publications
 
 ## Approach
-![Image extraction and classification pipeline](figures/chemical_patents_approach.svg)
+![Image extraction and classification pipeline](figures/chemical_patents_approach.png)

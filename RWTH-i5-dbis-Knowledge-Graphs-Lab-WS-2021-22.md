@@ -6,8 +6,8 @@
 * Python and common Python Libraries
 
 # Tasks
-* [Event Series Completion](ws21-22_Scientific-Event-Series-Completion.md)
-* [Chemical Compounds](ws21-22_chemical-compounds.md)
+* [Event Series Completion](ws21-22_Scientific-Event-Series-Completion)
+* [Chemical Compounds](ws21-22_chemical-compounds)
 
 
 # Links

@@ -6,8 +6,8 @@
 * Python and common Python Libraries
 
 # Tasks
-* [Event Series Completion](ss22_event_series_completion.md)
-* [Chemical Patents](ss22_chemical-patents.md)
+* [Event Series Completion](ss22_event_series_completion)
+* [Chemical Patents](ss22_chemical-patents)
 ---
 # Links
 ## RWTH
@@ -29,4 +29,4 @@ an Overview - Heist et al.](https://arxiv.org/pdf/2003.00719.pdf)
 * Conceptual Structures: Information Processing in Mind and Machine , John F. Sowa, Longman Higher Education, 1983, ISBN 978-0201144727
 
 # Previous Knowledge Graph Labs
-* [KGL WS2021/22](RWTH-i5-dbis-Knowledge-Graphs-Lab-WS-2021-22.md)
+* [KGL WS2021/22](RWTH-i5-dbis-Knowledge-Graphs-Lab-WS-2021-22)

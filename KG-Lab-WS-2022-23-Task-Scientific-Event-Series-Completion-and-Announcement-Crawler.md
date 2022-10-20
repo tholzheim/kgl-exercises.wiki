@@ -1,5 +1,6 @@
 # Introduction
 ## ConfIDent Project
+* [ConfIDent Requirements and Use Cases Wiki](https://rq.bitplan.com/index.php/Goals)
 * [ConfIDent goals](https://rq.bitplan.com/index.php/Goals)
 * [ConfIDent Technical Blueprint](https://rq.bitplan.com/index.php/ConfIDent_Technical_Blueprint)
 * [ConfIDent server at RWTH Aachen i5](https://confident.dbis.rwth-aachen.de/)

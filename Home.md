@@ -7,7 +7,7 @@
 
 # Tasks
 * [Scientific Event Series Completion and Announcement Crawler](KG-Lab-WS-2022-23-Task-Scientific-Event-Series-Completion-and-Announcement-Crawler)
-* [Chemical Patents](ws22-23_chemicals)
+* [Information Extraction from Scientific Literature and Patents](ws22-23_chemicals)
 ---
 # Links
 ## RWTH

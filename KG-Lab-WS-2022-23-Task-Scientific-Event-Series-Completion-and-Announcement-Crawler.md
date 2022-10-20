@@ -19,6 +19,7 @@
 *  Find Conference + Series
    * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) → [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
+   * e.g. [K-CAP Conference Wikidata(Scholia) Entry](https://scholia.toolforge.org/event-series/Q64852380)
 *  Find (past) Announcements
 *  Guess Future Announcement - Find Trigger
 *  Apply Event Series Completion as per past KG Lab results

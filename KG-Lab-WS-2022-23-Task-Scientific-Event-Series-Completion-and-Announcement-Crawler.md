@@ -32,8 +32,8 @@
 
 
 # Research Questions
-* How often can the algorithm successfully applied?
-* Which obstacles have to be overcome?
+* How often can the algorithm be successfully applied?
+* Which obstacles have to be overcome to increase the success rate?
 * How can the success rate be improved by overcoming obstacles?
 
 # Technology Stack

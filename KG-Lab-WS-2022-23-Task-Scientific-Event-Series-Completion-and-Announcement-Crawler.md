@@ -1,0 +1,18 @@
+# Introduction
+## ConfIDent Project
+* [ConfIDent Requirements and Use Cases Wiki](https://rq.bitplan.com/index.php/Goals)
+* [ConfIDent goals](https://rq.bitplan.com/index.php/Goals)
+* [ConfIDent Technical Blueprint](https://rq.bitplan.com/index.php/ConfIDent_Technical_Blueprint)
+* [ConfIDent server at RWTH Aachen i5](https://confident.dbis.rwth-aachen.de/)
+* [OpenResearch](https://www.openresearch.org/wiki/Main_Page)
+## CEUR-WS
+* [CEUR-WS homepage](http://ceur-ws.org/)
+* [CEUR-WS Volume browser](http://ceur-ws-browser.bitplan.com)
+* [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
+* [CEUR-WS Wikidata Entry](https://www.wikidata.org/wiki/Q27230297)
+# Task
+*    Starting Point: CEUR-WS Volume
+*    Find Conference + Series
+*    Find (past) Announcements
+*     Guess Future Announcement - Find Trigger
+*    Apply Event Series Completion as per past KG Lab results

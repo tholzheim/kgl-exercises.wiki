@@ -2,7 +2,7 @@
 ## ConfIDent Project
 * [ConfIDent Technical Blueprint](https://rq.bitplan.com/index.php/ConfIDent_Technical_Blueprint)
 * [ConfIDent server at RWTH Aachen i5](https://confident.dbis.rwth-aachen.de/)
-* [OpenResearch https://www.openresearch.org/wiki/Main_Page]
+* [OpenResearch](https://www.openresearch.org/wiki/Main_Page)
 # Task
 *    Starting Point: CEUR-WS Volume
 *    Find Conference + Series

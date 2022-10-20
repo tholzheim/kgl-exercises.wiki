@@ -17,7 +17,7 @@
 * Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/)
 * in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)
 *  Find Conference + Series
-   * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html)→[DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
+   * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) and [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
 *  Find (past) Announcements
 *  Guess Future Announcement - Find Trigger

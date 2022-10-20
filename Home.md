@@ -6,7 +6,7 @@
 * Python and common Python Libraries
 
 # Tasks
-* [Event Series Completion](ws22-23_event_series_completion)
+* [Scientific Event Series Completion and Announcement Crawler](KG-Lab-WS-2022-23-Task-Scientific-Event-Series-Completion-and-Announcement-Crawler.md)
 * [Chemical Patents](ws22-23_chemicals)
 ---
 # Links

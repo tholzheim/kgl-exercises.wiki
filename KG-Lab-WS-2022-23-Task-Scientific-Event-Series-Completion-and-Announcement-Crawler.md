@@ -26,6 +26,6 @@
    * previous [K-CAP 2017 Wikidata entry](https://scholia.toolforge.org/event/Q109471273) → [K-CAP 2017 Website](https://k-cap2017.org/)
 *  Guess Future Announcement - Find Trigger
    * e.g. [https://k-cap2023.org/](https://k-cap2023.org/) versus [https://www.k-cap.org/2023](https://www.k-cap.org/2023)
-   * e.g. [Internet Search for K-CAP 2023](https://www.google.com/search?client=firefox-b-d&q=K-CAP+2023)
+   * e.g. [Internet Search for K-CAP 2023](https://www.google.com/search?client=firefox-b-d&q=K-CAP+2023) → [Twitter message on K-CAP 2023](https://twitter.com/josemanuelgp/status/1530136348576841728)
 *  Apply Event Series Completion as per past KG Lab results
    * e.g. create Wikidata/ConfIDent/OpenResearch Entry for Event (K-CAP 2023 in our example)

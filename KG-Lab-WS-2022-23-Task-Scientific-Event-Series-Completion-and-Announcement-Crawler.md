@@ -10,6 +10,9 @@
 * [CEUR-WS Volume browser](http://ceur-ws-browser.bitplan.com)
 * [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
 * [CEUR-WS Wikidata Entry](https://www.wikidata.org/wiki/Q27230297)
+## Conference Corpus
+* [Conference Corpus documentation](https://wiki.bitplan.com/index.php/ConferenceCorpus)
+* [Conference Corpus online](http://cc.bitplan.com)
 # Task
 * Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/)
 * in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)

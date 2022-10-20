@@ -9,3 +9,6 @@
 *    Find (past) Announcements
 *     Guess Future Announcement - Find Trigger
 *    Apply Event Series Completion as per past KG Lab results
+## CEUR-WS
+* [http://ceur-ws.org/](CEUR-WS homepage]
+* [http://ceur-ws-browser.bitplan.com](CEUR-WS Volume browser)

@@ -14,7 +14,7 @@
 * [Conference Corpus documentation](https://wiki.bitplan.com/index.php/ConferenceCorpus)
 * [Conference Corpus online](http://cc.bitplan.com)
 # Task
-* Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/)
+* Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/) (for all 3000+ Volumes)
 * in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)
 *  Find Conference + Series
    * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) → [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)

@@ -29,3 +29,9 @@
    * e.g. [Internet Search for K-CAP 2023](https://www.google.com/search?client=firefox-b-d&q=K-CAP+2023) → [Twitter message on K-CAP 2023](https://twitter.com/josemanuelgp/status/1530136348576841728) → [Anna Lisa Gentile on Twitter](https://twitter.com/AnLiGentile) → [Anna Lisa Gentile on Scholia](https://scholia.toolforge.org/author/Q54832532)
 *  Apply Event Series Completion as per past KG Lab results
    * e.g. create Wikidata/ConfIDent/OpenResearch Entry for Event (K-CAP 2023 in our example)
+
+
+# Research Questions
+* How often can the algorithm successfully applied?
+* Which obstacles have to be overcome?
+* How can the success rate be improved by overcoming obstacles?

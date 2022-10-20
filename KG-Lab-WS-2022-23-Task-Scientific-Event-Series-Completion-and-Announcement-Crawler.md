@@ -21,6 +21,6 @@
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
    * e.g. [K-CAP Conference Wikidata(Scholia) Entry](https://scholia.toolforge.org/event-series/Q64852380)
 *  Find (past) Announcements
-   * e.g. via [K-CAP 2021 Wikidata entry](https://www.wikidata.org/wiki/Q109467200)
+   * e.g. via [K-CAP 2021 Wikidata entry](https://www.wikidata.org/wiki/Q109467200)[K-CAP 2021 Website](https://www.k-cap.org/2021/)
 *  Guess Future Announcement - Find Trigger
 *  Apply Event Series Completion as per past KG Lab results

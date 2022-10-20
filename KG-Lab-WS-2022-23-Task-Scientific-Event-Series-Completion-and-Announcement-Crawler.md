@@ -35,3 +35,9 @@
 * How often can the algorithm successfully applied?
 * Which obstacles have to be overcome?
 * How can the success rate be improved by overcoming obstacles?
+
+# Technology Stack
+* Python
+* SPARQL backend, justpy frontend
+* existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)
+* correctness check by statistical analysis - likelihood for correctness depending on length of series so far

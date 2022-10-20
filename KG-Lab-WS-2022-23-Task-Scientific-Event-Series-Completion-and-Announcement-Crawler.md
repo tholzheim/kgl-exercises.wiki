@@ -11,7 +11,7 @@
 * [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
 * [CEUR-WS Wikidata Entry](https://www.wikidata.org/wiki/Q27230297)
 # Task
-*    Starting Point: CEUR-WS Volume
+* Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/)
 *    Find Conference + Series
 *    Find (past) Announcements
 *     Guess Future Announcement - Find Trigger

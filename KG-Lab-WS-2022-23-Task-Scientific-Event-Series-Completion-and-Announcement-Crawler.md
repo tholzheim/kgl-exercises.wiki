@@ -6,6 +6,7 @@
 ## CEUR-WS
 * [CEUR-WS homepage](http://ceur-ws.org/)
 * [CEUR-WS Volume browser](http://ceur-ws-browser.bitplan.com)
+* [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
 # Task
 *    Starting Point: CEUR-WS Volume
 *    Find Conference + Series

@@ -1,4 +1,4 @@
-# Information Fxtraction from Scientific Literature and Patents
+# Information Extraction from Scientific Literature and Patents
 
 ## Motivation
 * Information is published in scientific paper or patents

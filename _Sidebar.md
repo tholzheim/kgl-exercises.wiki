@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Tasks](Home#Tasks)
   * [Scientific Event Series Completion and Announcement Crawler](https://github.com/tholzheim/kgl-exercises/wiki/KG-Lab-WS-2022-23-Task-Scientific-Event-Series-Completion-and-Announcement-Crawler)
-  * [Information Fxtraction from Scientific Literature and Patents](ws22-23_chemicals)
+  * [Information Extraction from Scientific Literature and Patents](ws22-23_chemicals)
 * [Previous Knowledge Graph Labs](Home#previous-knowledge-graph-labs)
   * [KGL SS 2022](ss22_introduction)
     * [Event Series Completion](ss22_event_series_completion)

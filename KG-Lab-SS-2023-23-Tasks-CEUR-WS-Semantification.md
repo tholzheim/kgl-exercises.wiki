@@ -6,6 +6,7 @@
 * [CEUR-WS Wikidata Queries](https://cr.bitplan.com/index.php/List_of_Queries)
 * [CEUR-WS Single Point of Truth Server](http://ceurspt.wikidata.dbis.rwth-aachen.de/index.html)
 * [CEUR-WS Single Point of Truth Server github project](https://github.com/ceurws/ceur-spt)
+* [CEUR-WS Semantic Mediawiki prototype](https://ceur-ws.bitplan.com/index.php/List_of_Volumes)
 * [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
 
 

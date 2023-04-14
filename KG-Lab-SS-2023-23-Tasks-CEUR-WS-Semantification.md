@@ -31,10 +31,6 @@
    * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) → [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
    * e.g. [K-CAP Conference Wikidata(Scholia) Entry](https://scholia.toolforge.org/event-series/Q64852380)
-*  Find (past) Announcements
-   * e.g. via [K-CAP 2021 Wikidata entry](https://www.wikidata.org/wiki/Q109467200) → [K-CAP 2021 Website](https://www.k-cap.org/2021/)
-   * previous [K-CAP 2019 Wikidata entry](https://www.wikidata.org/wiki/Q109471275) → [K-CAP 2019 Website](https://www.k-cap.org/2019/)
-   * previous [K-CAP 2017 Wikidata entry](https://scholia.toolforge.org/event/Q109471273) → [K-CAP 2017 Website](https://k-cap2017.org/)
 *  Apply Event Series Completion as per past KG Lab results
    * e.g. create Wikidata statement for Event linked to series
 

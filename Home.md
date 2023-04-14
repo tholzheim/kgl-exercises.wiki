@@ -1,4 +1,4 @@
-# Introduction
+# Introduction Knowledge Graph Lab WS 2023
 ## CEUR-WS
 * [CEUR-WS homepage](http://ceur-ws.org/)
 * [CEUR-WS Wikidata Entry](https://www.wikidata.org/wiki/Q27230297)

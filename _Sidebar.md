@@ -9,3 +9,6 @@
   * [KGL WS 2021/22](RWTH-i5-dbis-Knowledge-Graphs-Lab-WS-2021-22)
     * [Event Series Completion](ws21-22_Scientific-Event-Series-Completion)
     * [Chemical Compounds](ws21-22_chemical-compounds)
+  * [KGL WS 2022/23](KGL-WS-2022-23)
+    * [Scientific Event Series Completion and Announcement Crawler](KG-Lab-WS-2022-23-Task-Scientific-Event-Series-Completion-and-Announcement-Crawler)
+    * [Information Extraction from Scientific Literature and Patents](ws22-23_chemicals)

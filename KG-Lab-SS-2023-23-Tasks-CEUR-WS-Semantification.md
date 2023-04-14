@@ -36,7 +36,7 @@
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
    * e.g. [K-CAP Conference Wikidata(Scholia) Entry](https://scholia.toolforge.org/event-series/Q64852380)
 *  Apply Event Series Completion as per past KG Lab results
-   * e.g. create Wikidata statement for Event linked to series
+   * e.g. create Wikidata statement for Event linked to series using [Property P179 part of the series](https://www.wikidata.org/wiki/Property:P179)
 
 
 ## Research Questions

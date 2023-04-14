@@ -76,7 +76,7 @@ Thus, knowing (and querying) all workshops of a conference is important but curr
 > :information_source: workshops of a series are not necessarily colocated with the same conference series, the conference might change/alternate. 
 >
 >Research Questions: 
->* Does a workshop changes its conference? (how often is it the case)
+>* Does a workshop change its conference? (how often is it the case)
 >* Is it related to the quality of the workshop?
 
 # Previous KGL Project Solutions

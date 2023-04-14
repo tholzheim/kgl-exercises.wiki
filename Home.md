@@ -1,32 +1,71 @@
-# RWTH i5 dbis Knowledge Graphs Lab WS 2022/23
+# Introduction
+## CEUR-WS
+* [CEUR-WS homepage](http://ceur-ws.org/)
+* [CEUR-WS Wikidata Entry](https://www.wikidata.org/wiki/Q27230297)
+* [CEUR-WS Volume browser](http://ceur-ws-browser.bitplan.com)
+* [CEUR-WS Wikidata Queries](https://cr.bitplan.com/index.php/List_of_Queries)
+* [CEUR-WS Single Point of Truth Server](http://ceurspt.wikidata.dbis.rwth-aachen.de/index.html)
+* [CEUR-WS Single Point of Truth Server github project](https://github.com/ceurws/ceur-spt)
+* [CEUR-WS Semantic Mediawiki prototype](https://ceur-ws.bitplan.com/index.php/List_of_Volumes)
+* [CEUR-WS Entry in ConfIDent RQ wiki](https://rq.bitplan.com/index.php?title=CEUR-WS)
 
-# Helpful Base Knowledge
-* Databases and Query Languages such as SQL, SPARQL
-* Software Engineering Basics
-* Python and common Python Libraries
+
+## ConfIDent Project
+* [ConfIDent Requirements and Use Cases Wiki](https://rq.bitplan.com/index.php/Goals)
+* [ConfIDent goals](https://rq.bitplan.com/index.php/Goals)
+* [ConfIDent Technical Blueprint](https://rq.bitplan.com/index.php/ConfIDent_Technical_Blueprint)
+* [ConfIDent server at RWTH Aachen i5](https://confident.dbis.rwth-aachen.de/)
+* [ConfIDent Semantic MediaWiki at TIB](https://www.confident-conference.org/index.php/Main_Page)
+* [OpenResearch](https://www.openresearch.org/wiki/Main_Page)
+
+## Conference Corpus
+* [Conference Corpus documentation](https://wiki.bitplan.com/index.php/ConferenceCorpus)
+* [Conference Corpus online](http://cc.bitplan.com)
 
 # Tasks
-* [Scientific Event Series Completion and Announcement Crawler](KG-Lab-WS-2022-23-Task-Scientific-Event-Series-Completion-and-Announcement-Crawler)
-* [Information Extraction from Scientific Literature and Patents](ws22-23_chemicals)
----
-# Links
-## RWTH
-* [dbis Knowledge Graphs Lab CMS Page WS 2022/23](https://dbis.rwth-aachen.de/dbis/index.php/2022/knowledge-graph-lab-ws-2022-23/)
-* [RWTH Moodle Knowledge Graphs Lab WS 2022/23](https://moodle.rwth-aachen.de/course/view.php?id=30605)
-* [Knowledge Graphs Lab Jupyter notebook Exercises/Tutorials](https://github.com/tholzheim/kgl-exercises)
-## Other
-* [Knowledge Graphs Introduction - LRI, PARIS SUD UNIVERSITY](https://www.lri.fr/~sais/KGC/)
-* [Chiara Campagnola - Introduction to Knowledge Graphs](https://towardsdatascience.com/an-introduction-to-knowledge-graphs-841bbc0e796e)
-* [Ergeta Muca - Introduction to Knowledge Graphs and their Applications](https://medium.com/analytics-vidhya/introduction-to-knowledge-graphs-and-their-applications-fb5b12da2a8b)
-## PDF Files
-* [Knowledge Graphs - Hogan et al.](https://arxiv.org/pdf/2003.02320.pdf)
-* [Knowledge Graphs on the Web - an Overview - Heist et al.](https://arxiv.org/pdf/2003.00719.pdf)
+## Task Colocation
+Academic workshops are often colocated with a conference but this information is not systematically and semantically available. 
+For trend detection, recommendation and exploring conferences and their workshops it is necessary that this relation is semantified and queryable. 
+Thus, knowing (and querying) all workshops of a conference is important but currently only available for a handful of workshop and conference pairs (see [WDQS Query](https://w.wiki/6aeN)).
 
-## Books
-* [Knowledge Graphs: Methodology, Tools and Selected Use Cases, Dieter Fensel et al, Springer, 2020, ISBN 978-3030374389](https://link.springer.com/book/10.1007/978-3-030-37439-6)
-* The Knowledge Graph Cookbook, Andreas Blumauer & Helmut Nagy, edition mono,monochrom, 2020, ISBN 978-3902796707
-* Conceptual Structures: Information Processing in Mind and Machine , John F. Sowa, Longman Higher Education, 1983, ISBN 978-0201144727
+* Input: Workshop proceedings title (with [colocated with (P11633)](https://www.wikidata.org/wiki/Property:P11633)  information)
+  * e.g. "Proceedings of the 3rd Wikidata Workshop 2022 **co-located with** the 21st International Semantic Web Conference (ISWC2022)" 
+  * find workshop
+  * find conference
+  
+* Starting Point: CEUR-WS Volume e.g. [Volume 2065](https://ceur-ws.org/Vol-3262/) [Volume 3262 in Volume Browser](http://cvb.bitplan.com/volume/3262) (for all 3000+ Volumes)
+* Check whether volume is a workshop event and  if it is colocated with a conference
+* Find Workshop + Conference
+   * all workshops for ceur-ws should exist in wikidata conferenecs might be missing
+   * e.g. via ceurspt api http://ceurspt.wikidata.dbis.rwth-aachen.de/Vol-3262.html
+   * e.g. via wikidata [The Third Wikidata Workshop (Q112055391)](https://www.wikidata.org/wiki/Q112055391) -- [colocated with (P11633)](https://www.wikidata.org/wiki/Property:P11633) --> [The 21th International Semantic Web Conference (Q109296593)](https://www.wikidata.org/wiki/Q109296593)
+*  Add relation (create conference entry if not present)
+   * e.g. create conference entry if missing
+   * e.g. create Wikidata statement for workshop linked to conference
+## Task Event Series Completion
+* Starting Point: CEUR-WS Volume e.g. 
+  * [Volume 2065](http://ceur-ws.org/Vol-2065/) 
+  * [Volume 2065 in Volume Browser](http://cvb.bitplan.com/volume/2065) 
+  * [Volume 2065 in Single Point of Truth Server](http://ceurspt.wikidata.dbis.rwth-aachen.de/Vol-2065.html)
+  (for all 3000+ Volumes)
+* Check whether volume is a workshop event (maybe colocated) or a standalone conference event
+* Try to find series via information from: dblp, wikidata, wikicfp using the dblp/wikidata SPARQL endpoints and or the Conference Corpus wikicfp event table eg. in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)
+*  Find Conference + Series
+   * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) → [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
+   * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
+   * e.g. [K-CAP Conference Wikidata(Scholia) Entry](https://scholia.toolforge.org/event-series/Q64852380)
+*  Apply Event Series Completion as per past KG Lab results
+   * e.g. create Wikidata statement for Event linked to series using [Property P179 part of the series](https://www.wikidata.org/wiki/Property:P179)
 
-# Previous Knowledge Graph Labs
-* [KGL SS 2022](ss22_introduction)
-* [KGL WS2021/22](RWTH-i5-dbis-Knowledge-Graphs-Lab-WS-2021-22)
+
+## Research Questions
+* How often can the algorithm be successfully applied?
+* Which obstacles have to be overcome to increase the success rate?
+* How can the success rate be improved by overcoming obstacles?
+
+# Technology Stack
+* Open Source projects with proper documentation, testing and CI
+* Python
+* SPARQL backend, justpy/nicegui/fastapi frontend
+* Caching with JSON, RDF Dumps, Sqlite or similar
+* existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)

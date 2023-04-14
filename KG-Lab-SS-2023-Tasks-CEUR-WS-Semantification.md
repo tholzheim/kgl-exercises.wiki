@@ -24,6 +24,24 @@
 
 # Tasks
 ## Task Colocation
+Academic workshops are often colocated with a conference but this information is not systematically and semantically available. 
+For trend detection, recommendation and exploring conferences and their workshops it is necessary that this relation is semantified and queryable. 
+Thus, knowing (and querying) all workshops of a conference is important but currently only available for a handful of workshop and conference pairs (see [WDQS Query](https://w.wiki/6aeN)).
+
+* Input: Workshop proceedings title (with [colocated with (P11633)](https://www.wikidata.org/wiki/Property:P11633)  information)
+  * e.g. "Proceedings of the 3rd Wikidata Workshop 2022 **co-located with** the 21st International Semantic Web Conference (ISWC2022)" 
+  * find workshop
+  * find conference
+  
+* Starting Point: CEUR-WS Volume e.g. [Volume 2065](https://ceur-ws.org/Vol-3262/) [Volume 3262 in Volume Browser](http://cvb.bitplan.com/volume/3262) (for all 3000+ Volumes)
+* Check whether volume is a workshop event and  if it is colocated with a conference
+* Find Workshop + Conference
+   * all workshops for ceur-ws should exist in wikidata conferenecs might be missing
+   * e.g. via ceurspt api http://ceurspt.wikidata.dbis.rwth-aachen.de/Vol-3262.html
+   * e.g. via wikidata [The Third Wikidata Workshop (Q112055391)](https://www.wikidata.org/wiki/Q112055391) -- [colocated with (P11633)](https://www.wikidata.org/wiki/Property:P11633) --> [The 21th International Semantic Web Conference (Q109296593)](https://www.wikidata.org/wiki/Q109296593)
+*  Add relation (create conference entry if not present)
+   * e.g. create conference entry if missing
+   * e.g. create Wikidata statement for workshop linked to conference
 ## Task Event Series Completion
 * Starting Point: CEUR-WS Volume e.g. 
   * [Volume 2065](http://ceur-ws.org/Vol-2065/) 

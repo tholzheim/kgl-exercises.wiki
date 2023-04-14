@@ -66,9 +66,13 @@ Thus, knowing (and querying) all workshops of a conference is important but curr
 # Technology Stack
 * Open Source projects with proper documentation, testing and CI
 * Python
+
 * SPARQL backend, justpy/nicegui/fastapi frontend
 * Caching with JSON, RDF Dumps, Sqlite or similar
 * existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)
+
+# Workshop and Conference Relation Example
+![workshop_conference_relation](https://user-images.githubusercontent.com/45004115/232037763-8e045ce4-2f75-40d1-93e5-20fbe821116e.svg)
 
 # Previous KGL Project Solutions
 * [Event Series Completion 2021](https://github.com/Paul-469/SPP-Knowledge-Graphs)

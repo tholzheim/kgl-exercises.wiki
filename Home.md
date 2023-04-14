@@ -72,7 +72,8 @@ Thus, knowing (and querying) all workshops of a conference is important but curr
 * existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)
 
 # Workshop and Conference Relation Example
-![workshop_conference_relation](https://user-images.githubusercontent.com/45004115/232037763-8e045ce4-2f75-40d1-93e5-20fbe821116e.svg)
+![workshop_and_conference_relation](https://user-images.githubusercontent.com/45004115/232038167-e61dd901-9b2a-484e-aada-f06dd1f3fe83.png)
+
 
 # Previous KGL Project Solutions
 * [Event Series Completion 2021](https://github.com/Paul-469/SPP-Knowledge-Graphs)

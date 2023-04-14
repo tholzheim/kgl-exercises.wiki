@@ -25,7 +25,8 @@
 ## Task Colocation
 ## Task Event Series Completion
 * Starting Point: CEUR-WS Volume e.g. [Volume 2065](http://ceur-ws.org/Vol-2065/) (for all 3000+ Volumes)
-* in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)
+* Check whether volume is a colocated workshop event or a standalone conference event
+* Try to find series via information from: dblp, wikidata, wikicfp using the dblp/wikidata SPARQL endpoints and or the Conference Corpus wikicfp event table eg. in Wikidata KG navigate from Proceedings e.g. [Proceedings of Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](http://www.wikidata.org/entity/Q113543753) to Workshop [Workshops and Tutorials of the 9th International Conference on Knowledge Capture ](https://www.wikidata.org/wiki/Q113618667)
 *  Find Conference + Series
    * e.g. via [DBLP  K-CAP 2017](https://dblp.org/db/conf/kcap/kcap2017w.html) → [DBLP K-CAP Series](https://dblp.org/db/conf/kcap/index.html)
    * e.g. [Conference Corpus RESTFul Query for K-CAP](https://conferencecorpus.bitplan.com/eventseries/K-CAP)
@@ -34,20 +35,18 @@
    * e.g. via [K-CAP 2021 Wikidata entry](https://www.wikidata.org/wiki/Q109467200) → [K-CAP 2021 Website](https://www.k-cap.org/2021/)
    * previous [K-CAP 2019 Wikidata entry](https://www.wikidata.org/wiki/Q109471275) → [K-CAP 2019 Website](https://www.k-cap.org/2019/)
    * previous [K-CAP 2017 Wikidata entry](https://scholia.toolforge.org/event/Q109471273) → [K-CAP 2017 Website](https://k-cap2017.org/)
-*  Guess Future Announcement - Find Trigger
-   * e.g. [https://k-cap2023.org/](https://k-cap2023.org/) versus [https://www.k-cap.org/2023](https://www.k-cap.org/2023)
-   * e.g. [Internet Search for K-CAP 2023](https://www.google.com/search?client=firefox-b-d&q=K-CAP+2023) → [Twitter message on K-CAP 2023](https://twitter.com/josemanuelgp/status/1530136348576841728) → [Anna Lisa Gentile on Twitter](https://twitter.com/AnLiGentile) → [Anna Lisa Gentile on Scholia](https://scholia.toolforge.org/author/Q54832532)
 *  Apply Event Series Completion as per past KG Lab results
-   * e.g. create Wikidata/ConfIDent/OpenResearch Entry for Event (K-CAP 2023 in our example)
+   * e.g. create Wikidata statement for Event linked to series
 
 
-# Research Questions
+## Research Questions
 * How often can the algorithm be successfully applied?
 * Which obstacles have to be overcome to increase the success rate?
 * How can the success rate be improved by overcoming obstacles?
 
 # Technology Stack
+* Open Source projects with proper documentation, testing and CI
 * Python
-* SPARQL backend, justpy frontend
+* SPARQL backend, justpy/nicegui/fastapi frontend
+* Caching with JSON, RDF Dumps, Sqlite or similar
 * existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)
-* correctness check by statistical analysis - likelihood for correctness depending on length of series so far

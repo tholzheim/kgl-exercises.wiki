@@ -73,7 +73,11 @@ Thus, knowing (and querying) all workshops of a conference is important but curr
 
 # Workshop and Conference Relation Example
 ![workshop_and_conference_relation](https://user-images.githubusercontent.com/45004115/232038167-e61dd901-9b2a-484e-aada-f06dd1f3fe83.png)
-
+> :information_source: workshops of a series are not necessarily colocated with the same conference series, the conference might change/alternate. 
+>
+>Research Questions: 
+>* Does a workshop changes its conference? (how often is it the case)
+>* Is it related to the quality of the workshop?
 
 # Previous KGL Project Solutions
 * [Event Series Completion 2021](https://github.com/Paul-469/SPP-Knowledge-Graphs)

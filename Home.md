@@ -69,3 +69,8 @@ Thus, knowing (and querying) all workshops of a conference is important but curr
 * SPARQL backend, justpy/nicegui/fastapi frontend
 * Caching with JSON, RDF Dumps, Sqlite or similar
 * existing libraries available e.g. for crawling (see e.g. Wiki-CFP crawler for ConferenceCorpus)
+
+# Previous KGL Project Solutions
+* [Event Series Completion 2021](https://github.com/Paul-469/SPP-Knowledge-Graphs)
+* [Event Prediction 2022](https://github.com/thislarz/KLab-22-23-ConfIdent)
+* [Event Prediction 2022](https://github.com/jamchu1/KGLab_WS2022)
